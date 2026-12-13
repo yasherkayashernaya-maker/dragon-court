@@ -1,0 +1,14 @@
+{
+ "name": "Dragon Court",
+ "short_name": "Dragon Court",
+ "start_url": "./",
+ "background_color": "#16264a",
+ "theme_color": "#16264a",
+ "icons": [
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
